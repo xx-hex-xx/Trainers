@@ -1,0 +1,24 @@
+{
+    "languages":  [
+                      {
+                          "id":  "en",
+                          "translation_file_md5":  "7dcdb157b906e0b8f237453f39e5fb55",
+                          "information_file_md5":  "2dda6ed273f76a445d40c4487c016b0b"
+                      },
+                      {
+                          "id":  "ru",
+                          "translation_file_md5":  "ff8f61966ba1c2e65c697d88563c5903",
+                          "information_file_md5":  "da4b915e94375ab81c1df80342bdd040"
+                      },
+                      {
+                          "id":  "de",
+                          "translation_file_md5":  "d3519de77d2c49a88138ed05ba6246f1",
+                          "information_file_md5":  "54d7340773661500c4ede9e3bc54a80f"
+                      },
+                      {
+                          "id":  "zh-hans",
+                          "translation_file_md5":  "61eca5d30985925f32a8f191335b5c18",
+                          "information_file_md5":  "8e1f77d96fce959987fffb912578d279"
+                      }
+                  ]
+}
