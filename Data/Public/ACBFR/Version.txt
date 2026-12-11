@@ -96,36 +96,34 @@ Added support for version 1.0.8 due to the game update on October 27, 2026.
 ◦ The "Low animals health" function has been improved. It now also affects the health of prey when hunting with a harpoon;
 ◦ Now when the "Infinite berserk dart effect duration" function is activated the "Fast berserk dart effect" function (if it was active) will be disabled and vice versa to prevent the effects of the two functions from overlapping.[Changes]
 // ====================================================================================================
-[Changes_ZH-HANS]***Update: 12/09/2026 (version 1.1)***
-Added support for version 1.0.9 due to the game update on December 08, 2026.
-
-***Update: 11/22/2026 (version 1.2)***
-Added German and Chinese (simplified) translations.
-– Added:
-◦ The "Infinite bones" function;
-◦ The "Ship ram always charged" function;
-◦ The "Contract subobjective always completed" function;
-◦ The "Fast rope dart reload" function.
-– Fixed:
-◦ Interface scaling issue on high-resolution screens;
-◦ A bug in the "Infinite money" function that could sometimes cause a game crash when loading a save and fast traveling;
-◦ A bug in the "High jump" function where value was not saved;
-◦ A bug in the "Teleport to custom marker" function that caused the teleport to function incorrectly if a custom marker was placed at sea;
-◦ A bug in the "Low enemies health," "Infinite allies health," and "Low animals health" functions that could sometimes cause the game to freeze when an NPC fell to the ground;
-◦ A bug in the "Free items upgrade" function that caused ship upgrades to not be visually displayed in the menu when purchased;
-◦ A bug in the "Easy fort conquer" function that could affect NPC health/defense and the ship's crew.
-– Changed:
-◦ The "Infinite crew" function has been improved. It now works even if you don't have enough crew to board a ship.
-
-***Update: 11/01/2026 (version 1.1)***
-Added support for version 1.0.8 due to the game update on October 27, 2026.
-– Fixed:
-◦ A bug in the "Ship invisibility" function that prevented it from being reactivated after it had been deactivated;
-◦ A bug in the "Infinite eagle vision effect" function which sometimes made it impossible to manually disable eagle vision.
-– Changed:
-◦ Now when the "Highlight nearby enemies & items" function is activated the "Infinite eagle vision" function (if it was active) will be disabled and vice versa to prevent the effects of the two functions from overlapping;
-◦ The "Low animals health" function has been improved. It now also affects the health of prey when hunting with a harpoon;
-◦ Now when the "Infinite berserk dart effect duration" function is activated the "Fast berserk dart effect" function (if it was active) will be disabled and vice versa to prevent the effects of the two functions from overlapping.[Changes]
+[Changes_ZH-HANS]***更新：2026年12月9日（版本1.1）***
+因游戏于2026年12月8日更新，新增了对1.0.9版本的支持。
+更新：2026年11月22日（版本1.2）***
+新增德语和中文（简体）翻译。
+– 新增：
+◦ “无限骨头”功能;
+◦ “舰船冲撞始终充能”功能;
+◦ “合同子目标始终完成”功能;
+◦ “快速绳索飞镖换弹”功能。
+– 修复：
+◦ 高分辨率屏幕界面缩放问题;
+◦ “无限金钱”功能中的一个漏洞，有时会导致加载存档和快速旅行时游戏崩溃;
+◦ “跳跃高度”功能中的一个错误，未保存数值;
+◦ “传送到自定义标记”功能中的一个漏洞，导致如果将自定义标记放置在海上，传送功能会异常;
+◦ “敌人一击必杀”、“盟友无限血量”和“动物一击必杀”功能中的一个漏洞，有时会导致NPC倒地时游戏卡顿;
+◦ “免费物品升级”功能中的一个错误，导致购买飞船升级时无法在菜单中以视觉形式显示;
+◦ “轻松攻占要塞”功能中的一个漏洞，可能影响NPC的生命值/防御以及船员。
+– 变更：
+◦ “无限船员”功能进行了改进。现在即使你没有足够的船员登船，它也能正常工作。
+更新：2026年11月1日（版本1.1）***
+由于2026年10月27日游戏更新，新增了对1.0.8版本的支持。
+– 修复：
+◦ “船只隐匿”功能中的一个漏洞，导致该功能在被关闭后无法重新激活;
+◦ “无限鹰眼效果”功能中的一个漏洞，有时导致无法手动禁用鹰视。
+– 变更：
+◦ 现在启用“高亮附近敌人和物品”功能时，如果“无限鹰眼”功能已启用，反之亦然，以避免两项功能效果重叠;
+◦ “动物一击必杀”功能已得到改进。现在它也会影响猎物在用鱼叉狩猎时的健康状况;
+◦ 现在，当“无限狂暴飞镖效果持续时间”功能启用时，“快速狂暴飞镖效果”（如果已激活）会被禁用，反之亦然，以防止两者效果重叠。[Changes]
 
 [GlobalMessage_EN][GlobalMessage]
 // ====================================================================================================
