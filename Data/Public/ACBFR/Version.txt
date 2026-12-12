@@ -65,8 +65,8 @@ Added support for version 1.0.8 due to the game update on October 27, 2026.
 ◦ Улучшена функция "Низкое здоровье животных". Теперь влияет и на здоровье добычи при охоте с гарпуном;
 ◦ Теперь при активации функции "Бесконечное действие яда берсерка" деактивируется функция "Быстрый эффект от яда берсерка" (если она была активирована) и наоборот, чтобы не перекрывать эффект от одной из функций.[Changes]
 // ====[ COMMUNITY ]===================================================================================
-[Changes_DE]***Update: 12/09/2026 (version 1.1)***
-Added support for version 1.0.9 due to the game update on December 08, 2026.
+[Changes_DE]***Aktualisierung: 09.12.2026 (Version 1.1)***
+Aufgrund des Spiel-Updates vom 8. Dezember 2026 wurde die Unterstützung für Version 1.0.9 hinzugefügt.
 
 ***Update: 11/22/2026 (version 1.2)***
 Added German and Chinese (simplified) translations.
