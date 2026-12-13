@@ -2,12 +2,12 @@
     "languages":  [
                       {
                           "id":  "en",
-                          "translation_file_md5":  "7dcdb157b906e0b8f237453f39e5fb55",
+                          "translation_file_md5":  "0378034130f213135e9f2148894b9281",
                           "information_file_md5":  "7a22bb0ce17d52f7f5499b248e305f70"
                       },
                       {
                           "id":  "ru",
-                          "translation_file_md5":  "a08c65b8170a8267133c2e872c7bee4a",
+                          "translation_file_md5":  "10c012c9b7d3b7a97a8ed6ba19ee1d2c",
                           "information_file_md5":  "a6d5856b447c80a7266f152334ebdac9"
                       }
                   ]
