@@ -1,0 +1,14 @@
+{
+    "languages":  [
+                      {
+                          "id":  "en",
+                          "translation_file_md5":  "7dcdb157b906e0b8f237453f39e5fb55",
+                          "information_file_md5":  "8babbebb0c58eb8556098a1df5414fa0"
+                      },
+                      {
+                          "id":  "ru",
+                          "translation_file_md5":  "90960614a10afa9151370896c50dbcaa",
+                          "information_file_md5":  "af4c72e57c4675d16b88c0e4b6a710b1"
+                      }
+                  ]
+}
