@@ -1,10 +1,15 @@
 # MLLR
-[Version]1.3[Version]
+[Version]1.4[Version]
 
-[Link_PlayGround.ru][Link]
-[Link_NexusMods][Link]
+[Link_PlayGround.ru]https://www.playground.ru/metro_last_light/cheat/metro_last_light_redux_trejner_28_1_0_0_3_1_0_1_10_1_0_0_4_next_gen_steam_gog_galaxy_egs_hex-1102826[Link]
+[Link_NexusMods]https://www.nexusmods.com/metrolastlightredux/mods/24?tab=files[Link]
 
-[Changes_EN]***Update: 08/03/2025 (version 1.3)***
+[Changes_EN]***Update: 12/15/2026 (version 1.4)***
+Added support for Next-Gen version (Steam: 1.0.0.4 (26163386), GOG GALAXY: 1.0.0.4 (3.0.0.19) и Epic Games Store: 1.0.0.4 (0.1.0.28)) due to the game update on October 22, 2026.
+– Fixed:
+◦ A bug in the "Invisibility" function that caused the crosshair to disappear.
+
+***Update: 08/03/2025 (version 1.3)***
 The trainer has been completely reworked, crashes during the game when using some functions have been fixed.
 – Added:
 ◦ The "Playing without gas mask" function;
@@ -25,7 +30,12 @@ The trainer has been completely reworked, crashes during the game when using som
 – Changed:
 ◦ Reduced the chance of crashing the game when the "Infinite money-ammo" function is activated during save loading and during transition between levels.[Changes]
 // ====================================================================================================
-[Changes_RU]***Обновление: 03.08.2025 (версия 1.3)***
+[Changes_RU]***Обновление: 15.12.2026 (версия 1.4)***
+Добавлена поддержка Next-Gen версии (Steam: 1.0.0.4 (26163386), GOG GALAXY: 1.0.0.4 (3.0.0.19) и Epic Games Store: 1.0.0.4 (0.1.0.28)) в связи с обновлением игры от 22 октября 2026.
+– Исправлено:
+◦ Ошибка в функции "Невидимость", из-за которой исчезало перекрестье прицела.
+
+***Обновление: 03.08.2025 (версия 1.3)***
 Трейнер полностью переработан, устранены вылеты во время игры при использовании некоторых функций.
 – Добавлено:
 ◦ Функция "Игра без противогаза";
@@ -45,3 +55,10 @@ The trainer has been completely reworked, crashes during the game when using som
 ***Обновление: 03.09.2022 (версия 1.1)***
 – Изменено:
 ◦ Уменьшена вероятность вылета из игры при активированной функции "Бесконечные патроны-деньги" во время загрузки сохранения и во время перехода между уровнями.[Changes]
+
+[GlobalMessage_EN][GlobalMessage]
+// ====================================================================================================
+[GlobalMessage_RU][GlobalMessage]
+
+[GlobalMessageHash][Hash]
+GlobalMessage_bHideDontShowAgain=true
