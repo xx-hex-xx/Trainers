@@ -1,10 +1,15 @@
 # M2033R
-[Version]1.4[Version]
+[Version]1.5[Version]
 
 [Link_PlayGround.ru]https://www.playground.ru/metro_2033_the_last_refuge/cheat/metro_2033_redux_trejner_28_1_0_0_3_1_0_1_10_1_0_0_4_next_gen_steam_gog_galaxy_egs_hex-1102285[Link]
 [Link_NexusMods]https://www.nexusmods.com/metro2033redux/mods/32?tab=files[Link]
 
-[Changes_EN]***Update: 12/13/2026 (version 1.4)***
+[Changes_EN]***Update: 12/27/2026 (version 1.5)***
+– Fixed:
+◦ A bug in the "Invisibility" function that caused the crosshair to disappear;
+◦ A bug in the "Infinite ammo" function which could sometimes cause the game to crash when reloading certain weapons and/or purchasing ammo in the store.
+
+***Update: 12/13/2026 (version 1.4)***
 Added support for Next-Gen version (Steam: 1.0.0.4 (26162904), GOG GALAXY: 1.0.0.4 (3.0.0.19) и Epic Games Store: 1.0.0.4 (0.1.0.28)) due to the game update on October 22, 2026.
 – Added:
 ◦ The "Infinite trolley health" function.
@@ -29,7 +34,12 @@ The trainer has been completely reworked, crashes during the game when using som
 – Changed:
 ◦ Reduced the chance of crashing the game when the "Infinite money-ammo" function is activated during save loading and during transition between levels.[Changes]
 // ====================================================================================================
-[Changes_RU]***Обновление: 13.12.2026 (версия 1.4)***
+[Changes_RU]***Обновление: 27.12.2026 (версия 1.5)***
+– Исправлено:
+◦ Ошибка в функции "Невидимость", из-за которой исчезало перекрестье прицела;
+◦ Ошибка в функции "Бесконечные боеприпасы", из-за которой иногда мог произойти вылет из игры при перезарядке на некоторых видах оружия и/или при покупке боеприпасов в магазине.
+
+***Обновление: 13.12.2026 (версия 1.4)***
 Добавлена поддержка Next-Gen версии (Steam: 1.0.0.4 (26162904), GOG GALAXY: 1.0.0.4 (3.0.0.19) и Epic Games Store: 1.0.0.4 (0.1.0.28)) в связи с обновлением игры от 22 октября 2026.
 – Добавлено:
 ◦ Функция "Бесконечное здоровье дрезины".
